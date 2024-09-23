@@ -18,5 +18,11 @@ Existen algunas características importantes de typescript las cuales son
 ## Core Types
 En Typescript existen tipos principales los cuales son los siguientes
 
-```number 1,5.5,-10 Son todos los números entre enteros y decimales```
+```js
+let example: number = 1; //Son todos los números entre enteros y decimales
+let example2: number = -10;
+let example3: number = 5.5;
+```
+
+
 
