@@ -40,5 +40,9 @@ Cualquier objeto de Javascript
 ```js
 let example: object = {age:30}; // Objecto
 ```
-
+### Array
+Cualquier arreglo de objetos, numeros, cualquier tipo en typescript
+```js
+let example: any[] = [1,"Hola",-10]; // Array
+```
 
