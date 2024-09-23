@@ -13,3 +13,5 @@ Existen algunas caracteristicas importantes de typescript las cuales son
 * Es un lenguaje por encima de Javascript
 * Todo se compila y termina siendo codigo Javascript
 
+
+
