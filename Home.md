@@ -5,6 +5,7 @@ La informacion de este curso solamente incluye lo que mi curso me proporcionó, 
 
 ### ¿Que es typescript?
 Es un lenguaje y compilador que ayuda a que el codigo en Javascript sea correcto sintácticamente, agregando tipos.
+
 ![Typescript1](https://i.imgur.com/9ag5z5f.png)
 
 Existen algunas caracteristicas importantes de typescript las cuales son
