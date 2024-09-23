@@ -1,4 +1,5 @@
 # Wiki para mi curso de Typescript
+## Todo lo basico
 ### Antes de comenzar
 La informacion de este curso solamente incluye lo que mi curso me proporcionó, estare subiendo informacion para hacer una wiki que me ayude a recordar lo basico de typescript
 
