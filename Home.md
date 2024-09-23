@@ -35,6 +35,10 @@ Es una variable con dos valores verdadero o falso
 ```js
 let example: boolean = true; // Boolean
 ```
-
+### Object
+Cualquier objeto de Javascript
+```js
+let example: object = {age:30}; // Objecto
+```
 
 
