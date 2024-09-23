@@ -13,6 +13,10 @@ Existen algunas características importantes de typescript las cuales son
 * Es un lenguaje por encima de Javascript
 * Todo se compila y termina siendo código Javascript
 
+## Types
 
+## Core Types
+En Typescript existen tipos principales los cuales son los siguientes
 
+```number 1,5.5,-10 Son todos los números entre enteros y decimales```
 
