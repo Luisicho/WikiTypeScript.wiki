@@ -25,6 +25,16 @@ let example: number = 1; //entero
 let example2: number = -10; //negativos
 let example3: number = 5.5; //decimal
 ```
+### String
+Son todos los textos
+```js
+let example: string = "Hola Mundo"; // String
+```
+### Boolean
+Es una variable con dos valores verdadero o falso
+```js
+let example: boolean = true; // Boolean
+```
 
 
 
