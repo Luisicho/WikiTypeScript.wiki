@@ -79,9 +79,17 @@ const literal:2.8 = 2.8;
 const humano: {genero: "masculino" | "femenino";}= {genero: "masculino",}
 ```
 ### Alias
-Es un tipado que sirve para guardar varios tipados y reproducirlos en variables o en otros tipados
+Es un tipado que sirve para guardar varios tipados y reproducirlos en variables o en otros tipados, en el puedes crear tus _propios tipados_
 ```js
 type Combinable = number | string;
 let combina: Combinable = 0;
 combina = "Hola"
+
+type User = { name: string; age: number };
+function greet(user: User) {
+  console.log('Hola soy ' + user.name);
+}
+function isOlder(user: User, checkAge: number) {
+  return checkAge > user.age;
+}
 ```
