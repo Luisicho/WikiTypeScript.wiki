@@ -78,3 +78,10 @@ Es un tipado que se utiliza para especificar literalmente el valor que puede ten
 const literal:2.8 = 2.8;
 const humano: {genero: "masculino" | "femenino";}= {genero: "masculino",}
 ```
+### Alias
+Es un tipado que sirve para guardar varios tipados y reproducirlos en variables o en otros tipados
+```js
+type Combinable = number | string;
+let combina: Combinable = 0;
+combina = "Hola"
+```
