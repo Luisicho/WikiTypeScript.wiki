@@ -63,7 +63,6 @@ enum Role {ADMIN, READ_ONLY, AUTOR}; // enum
 ### Any
 Es cualquier objeto, básicamente dejando libre el tipado de TypeScript
 ```js
-
-const numero: any = 1; // any
+let numero: any = 1; // any
 numero = "Hola";
 ```
