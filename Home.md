@@ -66,3 +66,9 @@ Es cualquier objeto, básicamente dejando libre el tipado de TypeScript
 let numero: any = 1; // any
 numero = "Hola";
 ```
+### Union
+Es una condicion que permite asignar una variable 2 o más tipados diferentes
+```js
+let numero: number | string = 1; // any
+numero = "Hola";
+```
