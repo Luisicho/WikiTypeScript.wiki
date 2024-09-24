@@ -69,6 +69,6 @@ numero = "Hola";
 ### Union
 Es una condicion que permite asignar una variable 2 o más tipados diferentes
 ```js
-let numero: number | string = 1; // any
+let numero: number | string = 1; // union
 numero = "Hola";
 ```
