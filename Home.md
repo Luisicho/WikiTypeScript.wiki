@@ -38,11 +38,25 @@ let example: boolean = true; // Boolean
 ### Object
 Cualquier objeto de Javascript
 ```js
-let example: object = {age:30}; // Objecto
+let example: {age:number;} = {age:30}; // Objecto
 ```
 ### Array
 Cualquier arreglo de objetos, numeros, cualquier tipo en typescript
 ```js
 let example: any[] = [1,"Hola",-10]; // Array
 ```
+### Tupla
+Solo existe en Typescript es un array con llaves de identificación
+```js
+let example: [number,string] = [1,"Hola"]; // tupla
+```
+### Enum
+Automáticamente enumera una contante global para identificadores
+```js
+// The same in the top and bottom
+// const ADMIN = 0;
+// const READ_ONLY = 1;
+// const AUTOR = 2;
 
+enum Role {ADMIN, READ_ONLY, AUTOR}; // enum
+```
