@@ -72,3 +72,9 @@ Es una condicion que permite asignar una variable 2 o más tipados diferentes
 let numero: number | string = 1; // union
 numero = "Hola";
 ```
+### Literal
+Es un tipado que se utiliza para especificar literalmente el valor que puede tener un objeto o variable
+```js
+const literal:2.8 = 2.8;
+const humano: {genero: "masculino" | "femenino";}= {genero: "masculino",}
+```
