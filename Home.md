@@ -51,7 +51,7 @@ Solo existe en Typescript es un array con llaves de identificación
 let example: [number,string] = [1,"Hola"]; // tupla
 ```
 ### Enum
-Automáticamente enumera una contante global para identificadores
+Automáticamente enumera una contaste global para identificadores
 ```js
 // The same in the top and bottom
 // const ADMIN = 0;
@@ -59,4 +59,11 @@ Automáticamente enumera una contante global para identificadores
 // const AUTOR = 2;
 
 enum Role {ADMIN, READ_ONLY, AUTOR}; // enum
+```
+### Any
+Es cualquier objeto, básicamente dejando libre el tipado de TypeScript
+```js
+
+const numero: any = 1; // any
+numero = "Hola";
 ```
