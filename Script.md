@@ -10,5 +10,5 @@ Dentro de cada comando existen banderas las cuales ayudan a ejecutar el comando 
 
 | Bandera     | Description | Ejemplo |
 | :---        |    :----:   | :--- |
-| `--watch`     | Esta bandera ayuda a ejercutar el comando `tsc`todo el tiempo cada vez que se guarda el documento compilado | ```bash tsc app.js --watch```   |
+| `--watch`   | Esta bandera ayuda a ejercutar el comando `tsc`todo el tiempo cada vez que se guarda el documento compilado | `tsc app.js --watch`|
 | Paragraph   | Text        | And more      |
