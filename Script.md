@@ -8,7 +8,7 @@ tsc app.ts
 ## Banderas
 Dentro de cada comando existen banderas las cuales ayudan a ejecutar el comando con diversas funcionalidades estas son las siguientes
 
-| Bandera     | Descripción | Ejemplo |
-| :---        |    :----:   | :---    |
+| Bandera     | Descripción |   Ejemplo   |
+| :---        |    :----:   |   :---      |
 | `--watch`   | Esta bandera ayuda a ejecutar el comando `tsc` todo el tiempo cada vez que se guarda el documento compilado | `tsc app.js --watch`|
 | `--watch`   |  | `tsc app.js --watch`|
