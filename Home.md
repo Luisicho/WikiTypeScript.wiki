@@ -112,7 +112,7 @@ function HolaMundo(): void {
 let copyHello: Function;
 copyHello = HolaMundo;
 copyHello();
-
+///////////////////////////////////////////////////////
 function HolaMundo(): void {
     console.log("Hola Mundo");
 }
