@@ -5,3 +5,10 @@ Typescript tiene como función principal la compilación de un archivo `.ts` se 
 ```bash
 tsc app.ts
 ```
+## Banderas
+Dentro de cada comando existen banderas las cuales ayudan a ejecutar el comando con diversas funcionalidades estas son las siguientes
+
+| Bandera     | Description | Ejemplo |
+| :---        |    :----:   | :--- |
+| `--watch`     | Esta bandera ayuda a ejercutar el comando `tsc`todo el tiempo cada vez que se guarda el documento compilado | ```bash tsc app.js --watch```   |
+| Paragraph   | Text        | And more      |
