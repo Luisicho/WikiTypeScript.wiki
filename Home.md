@@ -102,3 +102,25 @@ function add(n1: number, n2:number): void{
   console.log(n1 + n2);
 }
 ```
+### Funtion
+Esta es un tipado de función, bien utilizado puede 
+```js
+function HolaMundo(): void {
+    console.log("Hola Mundo");
+}
+
+let copyHello: Function;
+copyHello = HolaMundo;
+copyHello();
+
+function HolaMundo(): void {
+    console.log("Hola Mundo");
+}
+function sumar(n1: number, n2: number){
+    return n1 + n2;
+}
+
+let sumatoria: (a: number, b: number) => number;
+sumatoria = sumar;    // Correcto
+sumatoria = HolaMundo // Error
+```
