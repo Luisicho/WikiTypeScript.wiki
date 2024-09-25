@@ -10,5 +10,5 @@ Dentro de cada comando existen banderas las cuales ayudan a ejecutar el comando 
 
 | Bandera     | Descripción |   Ejemplo   |
 | :---        |    :----   |   :---      |
-| `--watch` \| `-w`   | Ejecuta el comando `tsc` todo el tiempo cada vez que se guarda el documento | `tsc app.js --watch`|
+| `--watch`\|`-w`   | Ejecuta el comando `tsc` todo el tiempo cada vez que se guarda el documento | `tsc app.js --watch`|
 | `--init`   | Inicializa un proyecto de Typescript o crea un `tsconfig.json` para configurar el compilar | `tsc --init`|
