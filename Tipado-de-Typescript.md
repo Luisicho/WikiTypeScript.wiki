@@ -118,3 +118,15 @@ printSuma(1, 2, (numero) => {
     console.log(numero)
 })
 ```
+### Unknown
+Esta es un tipado de función que se utiliza para validar un poco una variable desconocida, esta se valida cuando se asigna a otra variable, sin embargo cuando se asigna una constante normalmente no marcará error.
+```js
+let userI: unknown;
+let userN: string;
+userI = 5;     //Correcto
+userI = "max"; //Correcto
+userN = userI; //Error
+if (typeof userI === "string"){
+    userN = userI; //Correcto
+}
+```
