@@ -76,7 +76,7 @@ function isOlder(user: User, checkAge: number) {
   return checkAge > user.age;
 }
 ```
-## Funciones
+## Funcion Types
 Existen varios tipos de tipados exclusivos para funciones, esto permite que una función retorne un dato especifico los cuales son las siguientes
 ### Void
 Esta es un tipado de función que no retorna nada, únicamente ejecuta el código dentro de la función
