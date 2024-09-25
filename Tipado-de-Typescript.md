@@ -1,5 +1,3 @@
-## Types
-
 ## Core Types
 En Typescript existen tipos principales los cuales son los siguientes
 
