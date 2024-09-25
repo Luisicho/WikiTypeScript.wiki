@@ -130,3 +130,11 @@ if (typeof userI === "string"){
     userN = userI; //Correcto
 }
 ```
+### Never
+Esta es un tipado de función que se utiliza para retornar nada, ni _undefinet_, ni algo _empty_, ni una funcion _void_, detiene todo en el proceso y no realiza nada más que ejecutar lo que se encuentra en ella misma.
+```js
+function generarEror(message: string, code: number): never{
+    throw{ message: message, errorCode: code};    
+}
+generarEror("Ocurrio error", 500)
+```
