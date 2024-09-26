@@ -14,3 +14,5 @@ Esta es una configuración del compilador typescript la cual cuenta con muchas p
 | :---          |    :----    |
 |`"target"` | Selecciona que versión de Javascript va a compilar |
 |`"lib"` | Especifica cuales librerías o archivos serán incluidos que se utilizarán en el runtime environment|
+|`"allowJs"` | Los archivos `.js` serán también compilados por typescript |
+|`"checkJs"` | Los archivos `.js` serán revisados por posibles errores mas no compilados |
