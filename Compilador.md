@@ -4,4 +4,4 @@ El archivo de configuración del compilador es iniciado con la bandera `--init` 
 | Configuración | Descripción |
 | :---          |    :----    |
 |`"exclude"` | Sirve para excluir todos los archivos que no se desean ser compilador por typescript |
-| `--init`   | Inicializa un proyecto  |
+|`"include"` | Es utilizado para especificar que será compilado por typescript específicamente      |
