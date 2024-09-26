@@ -19,4 +19,4 @@ Esta es una configuración del compilador typescript la cual cuenta con muchas p
 |`"sourceMap"` | Crea archivos `.js.map` que conectan el código de `.js` al código `.ts` para ver los archivos `.ts` en un buscador y poder hacer debug |
 |`"outDir"`  | Especifica la ruta donde los archivos compilados se guardarán |
 |`"rootDir"` | Especifica la ruta de los archivos que serán compilados |
-|`"removeComments"` | Elimina todos los comentarios en el archivo `.js` compulado |
+|`"removeComments"` | Elimina todos los comentarios en el archivo `.js` compilado |
