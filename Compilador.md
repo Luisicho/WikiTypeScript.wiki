@@ -1,2 +1,7 @@
 # Configuración de compilador
 El archivo de configuración del compilador es iniciado con la bandera `--init` dentro del comando `tsc` este archivo lleva por nombre `tsconfig.json` y contiene muchas configuraciones para que el compilador, estas configuraciones son las siguientes.
+
+| Configuración | Descripción |
+| :---          |    :----    |
+|`"exclude"` | Sirve para excluir todos los archivos que no se desean ser compilador por typescript |
+| `--init`   | Inicializa un proyecto  |
