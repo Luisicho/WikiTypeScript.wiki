@@ -21,3 +21,4 @@ Esta es una configuración del compilador typescript la cual cuenta con muchas p
 |`"rootDir"` | Especifica la ruta de los archivos que serán compilados |
 |`"removeComments"` | Elimina todos los comentarios en el archivo `.js` compilado |
 |`"noEmitOnError"` | Compila a pesar de detectar errores dentro del código de Typescript |
+|`"strict"` | Activa todas las revisiones de strings las cuales son <ul><li>`"noImplicitAny"`</li><li>`"strictNullChecks"`</li><li>`"strictFunctionTypes"`</li><li>`"strictBindCallApply"`</li><li>`"strictPropertyInitialization"`</li><li>`"strictBuiltinIteratorReturn"`</li><li>`"noImplicitThis"`</li><li>`"useUnknownInCatchVariables"`</li><li>`"alwaysStrict"`</li></ul> |
