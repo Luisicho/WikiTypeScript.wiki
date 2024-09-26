@@ -20,3 +20,4 @@ Esta es una configuración del compilador typescript la cual cuenta con muchas p
 |`"outDir"`  | Especifica la ruta donde los archivos compilados se guardarán |
 |`"rootDir"` | Especifica la ruta de los archivos que serán compilados |
 |`"removeComments"` | Elimina todos los comentarios en el archivo `.js` compilado |
+|`"noEmitOnError"` | Compila a pesar de detectar errores dentro del código de Typescript |
