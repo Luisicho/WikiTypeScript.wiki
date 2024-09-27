@@ -46,7 +46,7 @@ Existe un operado llamado _Spread_ el cual ayuda a separar un array o un objeto 
 ```js
 const hob = ["Futbol", "Video Juegos"];
 const extraHob = ["Brincar"];
-extraHob.push(...hob); //Agrego extraHob a hob
+extraHob.push(...hob); //Agrego hob a extraHob
 const num = {
     valor: 2,
     signo: "+"
