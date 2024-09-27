@@ -42,7 +42,7 @@ variable = "Hola" // Error por constante
 Existen operadores para el uso de objetos y variables que facilitan su manejo e interacción.
 
 #### Spread
-Existe un operado llamado _Spread_ el cual ayuda a separar un array o un objeto en partes para su uso, este operador se puede utilizar colocando `...` antes del objeto o el array.
+Existe un operado llamado _Spread_ el cual ayuda a separar un array o un objeto en partes para su uso, este operador se puede utilizar colocando `...` antes del objeto o el array, este operador crea un arreglo separado por comas.
 ```js
 const hob = ["Futbol", "Video Juegos"];
 const extraHob = ["Brincar"];
@@ -54,7 +54,7 @@ const num = {
 const copiNum = {...num} //Copia de el objeto
 ```
 ##### Rest Parameters
-Estos son un tipo de parámetros que van en concordancia con el operador Spread, permite especificar un numero infinito de variables de función.
+Estos son un tipo de parámetros que van en concordancia con el operador Spread, permite especificar un numero infinito de variables de función, creando un arreglo separado por comas.
 ```js
 const sumatoria = (...numbers: number[]) => {
   //Metodo para sumar todas las variables
