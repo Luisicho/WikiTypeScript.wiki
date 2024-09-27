@@ -38,3 +38,4 @@ Esta declaración permite que la variable sea única y no pueda ser remplazada, 
 const variable = 2;
 variable = "Hola" // Error por constante
 ```
+
