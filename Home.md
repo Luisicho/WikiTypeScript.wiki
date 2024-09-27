@@ -65,3 +65,17 @@ const sumatoria = (...numbers: number[]) => {
 const addNumeros = sumatoria(1,2,3,4,5,6);
 console.log(addNumeros);
 ```
+#### Destructuring
+Se utiliza para desfragmentar un array a variables u objetos, puede desfragmentar objetos o arrays.
+```js
+const hobies = ["Hobby1", "Hobby2", "Hobby3"];
+const [hobby1, hobby2, ...demasHobbyes] = hobies; //Desfragmentando array en variables
+console.log(hobies, hobby1, hobby2);
+
+const personita = {
+  nombre: "Luis",
+  edad: 3,
+};
+const { edad, nombre } = personita; //Desfragmentando objeto en variables
+console.log(personita, edad, nombre);
+```
