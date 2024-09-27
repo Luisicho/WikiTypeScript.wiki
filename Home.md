@@ -57,6 +57,7 @@ const copiNum = {...num} //Copia de el objeto
 Estos son un tipo de parámetros que van en concordancia con el operador Spread, permite especificar un numero infinito de variables de función.
 ```js
 const sumatoria = (...numbers: number[]) => {
+  //Metodo para sumar todas las variables
   numbers.reduce((curResult, curValue) => {
     return curResult + curValue;
   }, 0);
