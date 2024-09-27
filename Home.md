@@ -12,3 +12,10 @@ Existen algunas características importantes de typescript las cuales son
 * No se puede ejecutar en el buscador
 * Es un lenguaje por encima de Javascript
 * Todo se compila y termina siendo código Javascript
+
+### Variables
+Existen diferencias entre las formas de etiquetar una variable las formas comunes para etiquetar son
+
+#### let
+#### var
+#### const
