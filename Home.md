@@ -53,4 +53,14 @@ const num = {
 }
 const copiNum = {...num} //Copia de el objeto
 ```
-
+##### Rest Parameters
+Estos son un tipo de parámetros que van en concordancia con el operador Spread, permite especificar un numero infinito de variables de función.
+```js
+const sumatoria = (...numbers: number[]) => {
+  numbers.reduce((curResult, curValue) => {
+    return curResult + curValue;
+  }, 0);
+};
+const addNumeros = sumatoria(1,2,3,4,5,6);
+console.log(addNumeros);
+```
