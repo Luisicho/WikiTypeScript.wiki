@@ -38,4 +38,19 @@ Esta declaración permite que la variable sea única y no pueda ser remplazada, 
 const variable = 2;
 variable = "Hola" // Error por constante
 ```
+### Operadores
+Existen operadores para el uso de objetos y variables que facilitan su manejo e interacción.
+
+#### Spread
+Existe un operado llamado _Spread_ el cual ayuda a separar un array o un objeto en partes para su uso, este operador se puede utilizar colocando `...` antes del objeto o el array.
+```js
+const hob = ["Futbol", "Video Juegos"];
+const extraHob = ["Brincar"];
+extraHob.push(...hob); //Agrego extraHob a hob
+const num = {
+    valor: 2,
+    signo: "+"
+}
+const copiNum = {...num} //Copia de el objeto
+```
 
