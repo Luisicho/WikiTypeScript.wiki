@@ -17,5 +17,24 @@ Existen algunas características importantes de typescript las cuales son
 Existen diferencias entre las formas de etiquetar una variable las formas comunes para etiquetar son
 
 #### let
+Esta declaración permite crear una variable dentro del bloque de código a utilizar, en este caso `variable` solamente puede ser utilizada dentro del if, ya que la declaración let maneja su funcionalidad dentro de bloques de código.
+```js
+if (true) {
+  let variable = true;
+}
+console.log(variable) // Error porque no existe variable
+```
 #### var
+Esta declaración permite crear una variable que es varias ocasiones se vuelve global para acceso dentro de otros métodos, `var` crea variables mas globales accesibles en otros documentos JavaScript.
+```js
+if (true) {
+  var variable = true;
+}
+console.log(variable) // Imprime el valor de variable
+```
 #### const
+Esta declaración permite que la variable sea única y no pueda ser remplazada, se convierte en una constante dentro del codigo.
+```js
+const variable = 2;
+variable = "Hola" // Error por constante
+```
