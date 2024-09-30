@@ -107,3 +107,14 @@ class Manzana{
    private sabor:string;
 }
 ```
+#### Shorting
+El etiquetado y declaración de características del objeto puede simplificarse dentro del constructor de la siguiente manera.
+```js
+class Manzana{
+   // Caracteristicas
+   //public color:string;
+   //private sabor:string;
+   constructor(public color:string, private sabor:string){
+   }
+}
+```
