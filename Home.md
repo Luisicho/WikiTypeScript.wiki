@@ -118,3 +118,26 @@ class Manzana{
    }
 }
 ```
+#### Propiedades
+Dentro de un etiquetado de características del objeto es posible colocar propiedades extras para el uso de esta característica, una de ellas es el readonly que permite tener estática una característica sin poder modificar y solamente leer.
+```js
+class Manzana{
+   // Caracteristicas
+   //public color:string;
+   //private sabor:string;
+   constructor(private readonly id:string, public color:string, private sabor:string){}
+}
+```
+#### Inherencia
+La Inherencia es la forma en cómo se heredan de un objeto a otro las propiedades, similar a como pasa en la vida real donde los padres heredan características a sus hijos, aquí sucede lo mismo y se propicia agregando la palabra extends al nombre de la clase.
+```js
+class Department {
+  private employees: string [] = [];
+  constructor(private readonly id: string,public name: string){}
+}
+class ITDepartment extends Department{
+  constructor(id: string, private admins: string[]){
+    super(id,"IT") //Constructor de Padre
+  }
+}
+```
