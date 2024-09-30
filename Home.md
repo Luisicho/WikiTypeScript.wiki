@@ -128,7 +128,7 @@ class Manzana{
    constructor(private readonly id:string, public color:string, private sabor:string){}
 }
 ```
-#### Inherencia
+### Inherencia
 La Inherencia es la forma en cómo se heredan de un objeto a otro las propiedades, similar a como pasa en la vida real donde los padres heredan características a sus hijos, aquí sucede lo mismo y se propicia agregando la palabra extends al nombre de la clase.
 ```js
 class Department {
@@ -141,7 +141,7 @@ class ITDepartment extends Department{
   }
 }
 ```
-##### Protected
+#### Protected
 Este es un etiquetado especial utilizado para clases con `inherencia`, es similar al etiquetado `private` con la condición que puede ser utilizado con clases que se unan a ella.
 ```js
 class Department {
@@ -152,6 +152,20 @@ class ITDepartment extends Department{
   constructor(id: string, private admins: string[]){
     super(id,"IT") //Constructor de Padre
     console.log(this.employees)
+  }
+}
+```
+### Get-Set
+Estas son métodos utilizadas para el manejo de características de un objeto, dichos métodos son comunes entre objetos y traen o modifican una característica, esto es una capa más de seguridad.
+```js
+class Department {
+  // name: string;
+  protected employees: string [] = [];
+  get Employees(){
+    return this.employees;
+  }
+  set Employees(E:string[]){
+    this.Employees = E;
   }
 }
 ```
