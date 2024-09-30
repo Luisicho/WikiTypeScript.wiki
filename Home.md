@@ -142,7 +142,7 @@ class ITDepartment extends Department{
 }
 ```
 ##### Protected
-Este es un etiquetado especial utilizado para clases con inherencia, es similar al etiquetado `private` con la condición que puede ser utilizado con clases que se unan a ella.
+Este es un etiquetado especial utilizado para clases con `inherencia`, es similar al etiquetado `private` con la condición que puede ser utilizado con clases que se unan a ella.
 ```js
 class Department {
   protected employees: string [] = [];
