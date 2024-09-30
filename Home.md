@@ -79,3 +79,31 @@ const personita = {
 const { edad, nombre } = personita; //Desfragmentando objeto en variables
 console.log(personita, edad, nombre);
 ```
+
+##Clases
+Una clase es una forma de representar un objeto o un concepto de la vida real a código, las clases tienen entonces características, métodos y constructores.
+```js
+class Manzana{
+   // Caracteristicas
+   color:string;
+   sabor:string;
+   // Constructor
+   constructor(c:string,s:string){
+      this.color = c;
+      this.sabor = s;
+   }
+   // Metodos
+   descripcion(){
+      console.log("Color: " + this.color + " Sabor: " + this.sabor);
+   }
+}
+```
+### Público y Privado
+Al declarar las características de un objeto es posible etiquetar las mismas para limitar su uso y generar extra-seguridad dentro del objeto. El etiquetado `publico` esta asignado por defecto, todas las características publicas pueden ser modificadas y leídas por cualquier situación donde este objeto se declare. El etiquetado `privado` permite privatizar las características de la clase y permite que solamente pueda ser accesible y leída dentro de los métodos o funciones dentro de la clase.
+```js
+class Manzana{
+   // Caracteristicas
+   public color:string;
+   private sabor:string;
+}
+```
