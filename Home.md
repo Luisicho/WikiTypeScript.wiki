@@ -181,3 +181,18 @@ class Department {
 const empleado = Department.createEmployee("luis");
 const año = Department.añoActual;
 ```
+### Abstract
+Este etiquetado funciona como un blueprint, el cual permite crear una clase y métodos abstractos, todos los métodos abstractos deben de pertenecer a las clases que lo heredan (`extends`) y no pueden ser inicializadas como un objeto (`new`)
+```js
+abstract class Department {
+   abstract describe(this: Department): void; 
+}
+class ITDepartment extends Department {
+   constructor(id: string, private admins: string[]){
+    super(); //Constructor de Padre
+  }
+  describe(this: Department){
+    console.log("It Departamento");
+  };
+}
+```
