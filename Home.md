@@ -213,3 +213,21 @@ user1 = {
     }
 }
 ```
+#### Implements
+Es la forma de etiquetar una clase la cual utilizaría la `Interface` antes configurada la clase con esta etiqueta está obligada a utilizar las características como los métodos de la `Interface`
+```js
+interface Saludo {
+  name: string;
+  agree(frase: string): void;
+}
+class Persona implements Saludo {
+  name: string;
+  age = 30;
+  constructor(n: string) {
+    this.name = n;
+  }
+  agree(frase: string): void {
+    console.log(frase);
+  }
+}
+```
