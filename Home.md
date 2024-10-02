@@ -196,3 +196,20 @@ class ITDepartment extends Department {
   };
 }
 ```
+### Interface
+Funciona como un plano de un objeto, donde se colocan sus características y funciones.
+```js
+interface Person {
+    name: string;
+    age: number;
+    agree(frase: string): void;
+}
+let user1: Person;
+user1 = {
+    name: "Luis",
+    age: 30,
+    agree(frase:string){
+        console.log(frase);
+    }
+}
+```
