@@ -169,3 +169,15 @@ class Department {
   }
 }
 ```
+### Static
+Son etiquetados que permiten utilizar funciones o variables sin necesidad de iniciar un objeto, son funciones públicas que sirven de utilidad.
+```js
+class Department {
+  static añoActual = 2024;
+  static createEmployee(name: string) {
+    return { name: name };
+  }
+}
+const empleado = Department.createEmployee("luis");
+const año = Department.añoActual;
+```
