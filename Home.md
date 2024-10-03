@@ -245,3 +245,21 @@ class Persona {
   }
 }
 ```
+#### Intersección
+Esta es un operador encargado de unir las intersecciones de tipos o incluso interfaces.
+```js
+type Admin = {
+    name: string;
+    activo: boolean;
+}
+type Employee = {
+    name: string;
+    startDate: Date;
+}
+type ElevatedEmployee = Admin & Employee;
+const e1: ElevatedEmployee = {
+    name:"Luis",
+    activo: true,
+    startDate: new Date()
+}
+```
