@@ -231,3 +231,17 @@ class Persona implements Saludo {
   }
 }
 ```
+### Optional Properties
+Son propiedades opcionales que ayudan a asignar o permitir una variable opcional. la variable opcional se representa con un `?` luego de el nombre de la variable y la variable por defecto se representa con un `=` para después agregar el valor por defecto.
+```js
+class Persona {
+  name?: string;
+  age = 30;
+  constructor(n?: string = "Hola") {
+    this.name = n;
+  }
+  agree(frase: string): void {
+    console.log(frase);
+  }
+}
+```
