@@ -246,7 +246,7 @@ class Persona {
 }
 ```
 #### Intersección
-Esta es un operador encargado de unir las intersecciones de tipos o incluso interfaces.
+Esta es un operador encargado de unir las intersecciones de tipos o incluso interfaces. Es utilizado con el signo `&` y se coloca entre los tipos o interfaces.
 ```js
 type Admin = {
     name: string;
