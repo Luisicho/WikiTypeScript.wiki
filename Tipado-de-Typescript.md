@@ -138,3 +138,4 @@ function generarEror(message: string, code: number): never{
 }
 generarEror("Ocurrio error", 500)
 ```
+##
