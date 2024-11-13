@@ -166,3 +166,15 @@ const userInput = <HTMLInputElement> document.getElementById('Hola')!;
 //Alias
 const userInput2 = document.getElementById('Hola')! as HTMLInputElement;
 ```
+### Index type
+Permite la libertad de nombrar a las características de un objeto de cualquier forma respetando el tipado especificado.
+```js
+interface ErrorContainer {
+    //username: string = 'luis'
+    [key: string]: string;
+}
+const error: ErrorContainer = {
+    message: 'oh noo!',
+    // numero: 1 //Error
+}
+```
