@@ -138,4 +138,23 @@ function generarEror(message: string, code: number): never{
 }
 generarEror("Ocurrio error", 500)
 ```
-##
+## Advanced types
+### Intersection
+Este es un tipado que une tipos de typescript, similares a interface inherencia.
+````js
+type Combinable = string | number;
+type Numeric = number | boolean;
+type Universal = Combinable & Numeric;
+```
+### Type Guard
+Es una condición que permite al código especificar el tipo de la variable. Puede validarse de distintas formas como lo son utilizando `typeof` o `in` o `instanceof`
+```js
+type Combinable = string | number;
+
+function sumatoria(a:Combinable, b:Combinable){
+    if(typeof a === 'string' || typeof b === 'string'){
+        return a.toString() + b.toString();
+    }
+    return a + b;
+}
+```
