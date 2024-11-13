@@ -158,3 +158,11 @@ function sumatoria(a:Combinable, b:Combinable){
     return a + b;
 }
 ```
+### Type Casting
+Permite especificar el tipo de dato de algún elemento u objeto.
+```js
+//Angle
+const userInput = <HTMLInputElement> document.getElementById('Hola')!;
+//Alias
+const userInput2 = document.getElementById('Hola')! as HTMLInputElement;
+```
