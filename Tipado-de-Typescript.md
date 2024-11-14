@@ -201,3 +201,11 @@ const fetchData = {
 // Valida si existe job en fetchData
 console.log(fetchData?.job?.title);
 ```
+### Nullish
+Valida si solo si la variable es _null_ o _undefined_
+```js
+const input = undefined;
+const data = input ?? "DEFAULT"
+//Imprime default
+console.log(data);
+```
