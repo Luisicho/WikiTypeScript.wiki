@@ -191,3 +191,13 @@ function sumatoria(a:Combinable, b:Combinable){
     return a + b;
 }
 ```
+### Optional Chaining
+Permite validar si un valor de objeto existe.
+```js
+const fetchData = {
+    id: '1',
+    name: 'luis',
+}
+// Valida si existe job en fetchData
+console.log(fetchData?.job?.title);
+```
