@@ -79,7 +79,14 @@ const personita = {
 const { edad, nombre } = personita; //Desfragmentando objeto en variables
 console.log(personita, edad, nombre);
 ```
-
+### Nullish
+Valida si solo si la variable es _null_ o _undefined_
+```js
+const input = undefined;
+const data = input ?? "DEFAULT"
+//Imprime default
+console.log(data);
+```
 ##Clases
 Una clase es una forma de representar un objeto o un concepto de la vida real a código, las clases tienen entonces características, métodos y constructores.
 ```js
