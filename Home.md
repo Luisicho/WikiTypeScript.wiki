@@ -79,7 +79,7 @@ const personita = {
 const { edad, nombre } = personita; //Desfragmentando objeto en variables
 console.log(personita, edad, nombre);
 ```
-### Nullish
+#### Nullish
 Valida si solo si la variable es _null_ o _undefined_
 ```js
 const input = undefined;
