@@ -178,3 +178,16 @@ const error: ErrorContainer = {
     // numero: 1 //Error
 }
 ```
+### Sobrecarga de Funciones
+Permite sobre cargar una función para especificar su retorno o agregar variables nuevas.
+```js
+type Combinable = string | number;
+function sumatoria(a:number, b:number): number;
+function sumatoria(a:string, b:string): string;
+function sumatoria(a:Combinable, b:Combinable){
+    if(typeof a === 'string' || typeof b === 'string'){
+        return a.toString() + b.toString();
+    }
+    return a + b;
+}
+```
