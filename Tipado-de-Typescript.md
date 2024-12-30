@@ -211,7 +211,7 @@ console.log(data);
 ```
 ## Generics
 Son tipos que permiten escribir código _reutilizable y adaptable_ a diferentes tipos de datos sin perder la seguridad que ofrece el sistema de tipos de TypeScript. Un tipo genérico se define utilizando una variable de tipo entre ángulos (`< >`).
-```
+```js
 // Usando la función con diferentes tipos:
 const result1 = Array<number>(42); // T se infiere como número
 const result2 = Array<string>("Hello"); // T se infiere como string
