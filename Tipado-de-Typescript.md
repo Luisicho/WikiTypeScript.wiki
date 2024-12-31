@@ -216,3 +216,13 @@ Son tipos que permiten escribir código _reutilizable y adaptable_ a diferentes 
 const result1 = Array<number>(42); // T se infiere como número
 const result2 = Array<string>("Hello"); // T se infiere como string
 ```
+### Function
+Con funciones genéricas podemos especificar y garantizar que dentro de una función typescript interprete la diferencia entre dos objetos, se garantiza que el objeto tipo _Y_ así como _U_ contengan sus propiedades y permitan el uso de estas luego de cualquier función o modificación.
+```js
+function mezclar<T, U>(objA:T, objB:U): T & U{
+    return Object.assign(objA,objB);
+}
+
+const mergeObj = mezclar<{name:string}, {edad:number}>({name:'Luis'}, {edad:25});
+console.log(mergeObj.name);
+```
