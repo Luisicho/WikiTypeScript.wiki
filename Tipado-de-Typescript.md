@@ -240,3 +240,13 @@ function contAndDescribe<T extends Lengthy>(element:T): [T , string]{
 
 console.log(contAndDescribe("Hola Amiga"));
 ```
+
+### Key Function
+Permite crear funciones genéricas para objetos la siguiente permite imprimir un valor _key_ del objeto y valida que exista este valor _key_ en el objeto
+```
+function extractAndConvert<T extends object, U extends keyof T> (obj: T, key: U){
+    return "Valor: " + obj[key];
+}
+
+extractAndConvert({name: "hola"}, "name");
+```
